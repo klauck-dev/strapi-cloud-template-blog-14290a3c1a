@@ -1,10 +1,12 @@
+'use strict';
+
 /**
  * blog-post router
  */
 
-import { factories } from '@strapi/strapi';
+const { createCoreRouter } = require('@strapi/strapi').factories;
 
-export default factories.createCoreRouter('api::blog-post.blog-post', {
+module.exports = createCoreRouter('api::blog-post.blog-post', {
   config: {
     find: {
       policies: [],
