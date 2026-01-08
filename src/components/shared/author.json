@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_author",
+  "info": {
+    "displayName": "Author",
+    "icon": "user",
+    "description": "Author component for blog posts"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "avatar": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

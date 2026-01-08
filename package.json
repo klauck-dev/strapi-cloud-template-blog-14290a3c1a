@@ -4,12 +4,12 @@
   "private": true,
   "description": "A Strapi application",
   "scripts": {
-    "build": "strapi build",
-    "deploy": "strapi deploy",
-    "develop": "strapi develop",
+    "build": "npx @strapi/strapi build",
+    "deploy": "npx @strapi/strapi deploy",
+    "develop": "npx @strapi/strapi develop",
     "seed:example": "node ./scripts/seed.js",
-    "start": "strapi start",
-    "strapi": "strapi"
+    "start": "npx @strapi/strapi start",
+    "strapi": "npx @strapi/strapi"
   },
   "dependencies": {
     "@strapi/plugin-cloud": "5.28.0",
